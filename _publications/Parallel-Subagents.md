@@ -12,4 +12,4 @@ citation: 'Zhiheng Lyu, Chengyu Yin, Lingming Zhang (2026). When Are Parallel Su
 
 We study whether letting coding agents delegate work to parallel subagents actually improves long-horizon repository construction (NL2Repo, ProgramBench). On randomly drawn tasks, parallel subagents improve hidden-test pass rates by only 1–5 percentage points at up to 3.8× the cost; gains concentrate on hard tasks and decompose into **self-checking**, **fresh context**, and **modularity**, most of which can be recovered by a single agent at a fraction of the cost.
 
-[Paper (arXiv:2611.33893)](https://arxiv.org/abs/2611.33893) · [3-min Reader's Guide (EN / 中文)](/blog/when-are-parallel-subagents-effective/)
+[Paper (arXiv:2611.33893)](https://arxiv.org/abs/2611.33893) · [8-min Reader's Guide (EN / 中文)](/blog/when-are-parallel-subagents-effective/)
