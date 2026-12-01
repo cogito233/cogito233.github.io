@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I'm Zhiheng. Welcome to my personal website! I'm a first-year Computer Science PhD student at the University of Illinois Urbana-Champaign (UIUC), advised by Professor [Lingming Zhang](http://lingming.cs.illinois.edu/). My research focuses on **AI for Software Engineering**, particularly agentic post-training, evaluation, and task synthesis.
+Hi, I'm Zhiheng. Welcome to my personal website! I'm a first-year Computer Science PhD student at the University of Illinois Urbana-Champaign (UIUC), advised by Professor [Lingming Zhang](http://lingming.cs.illinois.edu/). My research focuses on **AI for Software Engineering**: turning real software tasks into long-horizon environments with reliable continuous rewards, and understanding why current coding agents still fail to scale on them.
 
 <p class="visitor-geo" id="visitor-geo" aria-live="polite"></p>
 <script>
@@ -31,6 +31,8 @@ I completed my M.Math. in Computer Science at the University of Waterloo (2026),
 ## Highlights
 
 <ul class="highlights">
+  <li class="hl__item--new"><span class="hl__date">Nov 2026</span><span><span class="hl__badge hl__badge--preview">Preview</span>Released <a href="https://tychoresearch.github.io/endlessperf/"><strong>EndlessPerf (Preview) ↗</strong></a> — 47 real-world CPU optimization tasks across 9 languages with bare-metal timing and differential fuzzing.</span></li>
+  <li class="hl__item--new"><span class="hl__date">Nov 2026</span><span><span class="hl__badge">New</span>Preprint on arXiv: <a href="https://arxiv.org/abs/2611.33893"><strong>When Are Parallel Subagents Effective for Coding? ↗</strong></a> — empirical study on long-horizon repository construction (<a href="/blog/when-are-parallel-subagents-effective/">3-min guide</a>).</span></li>
   <li><span class="hl__date">Sep 2026</span><span>New blog post: <a href="/blog/three-orders-of-self-improvement/"><strong>How Far Has RSI Gotten in Post-Training?</strong></a> — from plain code agent to RSI: four orders, which one agents have reached (English / 中文).</span></li>
   <li><span class="hl__date">Aug 2026</span><span>Joining <strong>UIUC</strong> as a CS PhD student, advised by Prof. <a href="http://lingming.cs.illinois.edu/">Lingming Zhang</a>.</span></li>
   <li><span class="hl__date">Jul 2026</span><span>Released <a href="https://arxiv.org/abs/2607.20911"><strong>Tencent WorkBuddy Bench</strong></a> — 260 contamination-resistant real-world tasks across Code, Web, Office, and Security.</span></li>
@@ -47,6 +49,8 @@ I completed my M.Math. in Computer Science at the University of Waterloo (2026),
 
 ## Research
 
+My current work centers on two questions: how to turn real software engineering tasks into **long-horizon environments with reliable continuous rewards** (such as [**EndlessPerf**](https://tychoresearch.github.io/endlessperf/)), and **why coding agents still plateau when scaling compute** on long-horizon work—spanning parallelism, trajectory diversity, maintainability, and supervision (starting with our study on [**parallel subagents**](https://arxiv.org/abs/2611.33893)). The longer version is in my [Research Statement](/statements/).
+
 ### Agentic Post-Training
 
 I work on the full pipeline of post-training for software engineering agents. As a co-first author and core developer of [**VerlTool**](https://github.com/TIGER-AI-Lab/verl-tool) (TMLR 2026; **Best Paper Award** at the [SPOT Workshop @ ICLR 2026](https://spoticlr.github.io/)), I built the stateful environment interaction protocol and SWE agent training pipeline. In my master's thesis, RLVR training took Qwen3-8B from **10.4% to 19.5%** on SWE-bench Verified. I also co-first authored [**SWE-Next**](https://arxiv.org/abs/2603.20691) (2,308 verifiable tasks mined from 311 real repositories) and [**BrowserAgent**](https://arxiv.org/abs/2502.01882) (TMLR).
@@ -57,7 +61,7 @@ As models get stronger, the definition of tasks becomes increasingly important. 
 
 <p class="dim">Earlier, I worked on causal reasoning and knowledge methods for LLMs: <a href="https://arxiv.org/abs/2407.16347">FactTrack</a> (NAACL 2025 Oral) for time-aware world state tracking in story outlines, <a href="https://arxiv.org/abs/2306.05836">Corr2Cause</a> (ICLR 2024) for testing pure causal inference, and psychologically-inspired causal prompting. I also contributed to StructEval and VideoScore.</p>
 
-For future research directions, see my [Research Statements](/statements/); my complete background is in my [CV](/files/CV.pdf).
+For where this is heading, see my [Research Statement](/statements/); my complete background is in my [CV](/files/CV.pdf).
 
 ## Selected Publications
 
@@ -78,4 +82,4 @@ For future research directions, see my [Research Statements](/statements/); my c
 
 ## Contact
 
-Feel free to reach out at `zhihenglyu.cs@gmail.com` for research collaboration, open-source projects, or mentorship.
+Feel free to reach out at `zl149@illinois.edu` (or `zhihenglyu.cs@gmail.com`) for research collaboration, internships, or open-source projects.

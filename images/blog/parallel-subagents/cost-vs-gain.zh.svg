@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+  <rect width="780" height="340" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="15.5" font-weight="700" fill="#0f172a">为什么多 Agent 在调研上大涨 +90.2%，在写代码上却只涨 +1–5 pp？</text>
+
+  <!-- LEFT: Research Search -->
+  <rect x="24" y="54" width="356" height="264" rx="10" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.5"/>
+  <rect x="24" y="54" width="356" height="34" rx="10" fill="#dcfce7"/>
+  <text x="40" y="76" font-size="13" font-weight="700" fill="#166534">开放式调研检索（Anthropic, 2025.06）</text>
+
+  <rect x="150" y="102" width="104" height="28" rx="6" fill="#0f172a"/>
+  <text x="202" y="120" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">主 Agent</text>
+
+  <line x1="175" y1="130" x2="90" y2="162" stroke="#16a34a" stroke-width="2"/>
+  <line x1="202" y1="130" x2="202" y2="162" stroke="#16a34a" stroke-width="2"/>
+  <line x1="229" y1="130" x2="314" y2="162" stroke="#16a34a" stroke-width="2"/>
+
+  <rect x="44" y="164" width="92" height="44" rx="6" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="90" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Subagent A</text>
+  <text x="90" y="198" text-anchor="middle" font-size="10" fill="#475569">独立信源 1</text>
+
+  <rect x="156" y="164" width="92" height="44" rx="6" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="202" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Subagent B</text>
+  <text x="202" y="198" text-anchor="middle" font-size="10" fill="#475569">独立信源 2</text>
+
+  <rect x="268" y="164" width="92" height="44" rx="6" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="314" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Subagent C</text>
+  <text x="314" y="198" text-anchor="middle" font-size="10" fill="#475569">独立信源 3</text>
+
+  <text x="202" y="232" text-anchor="middle" font-size="11.5" fill="#475569">分支彼此独立 · 几乎无状态冲突</text>
+
+  <rect x="44" y="252" width="316" height="48" rx="8" fill="#dcfce7"/>
+  <text x="202" y="274" text-anchor="middle" font-size="16" font-weight="800" fill="#166534">比单 Agent 高出 +90.2%</text>
+  <text x="202" y="291" text-anchor="middle" font-size="11" fill="#15803d">并行天然线性放大人效</text>
+
+  <!-- RIGHT: Coding Repo Construction -->
+  <rect x="400" y="54" width="356" height="264" rx="10" fill="#ffffff" stroke="#fecaca" stroke-width="1.5"/>
+  <rect x="400" y="54" width="356" height="34" rx="10" fill="#fee2e2"/>
+  <text x="416" y="76" font-size="13" font-weight="700" fill="#991b1b">真实仓库构建（本研究, 2026.11）</text>
+
+  <rect x="420" y="102" width="88" height="28" rx="6" fill="#fff1f2" stroke="#fca5a5"/>
+  <text x="464" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">Subagent A</text>
+
+  <rect x="534" y="102" width="88" height="28" rx="6" fill="#fff1f2" stroke="#fca5a5"/>
+  <text x="578" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">主 Agent</text>
+
+  <rect x="648" y="102" width="88" height="28" rx="6" fill="#fff1f2" stroke="#fca5a5"/>
+  <text x="692" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">Subagent B</text>
+
+  <line x1="464" y1="130" x2="545" y2="162" stroke="#dc2626" stroke-width="2"/>
+  <line x1="578" y1="130" x2="578" y2="162" stroke="#dc2626" stroke-width="2"/>
+  <line x1="692" y1="130" x2="611" y2="162" stroke="#dc2626" stroke-width="2"/>
+
+  <rect x="448" y="164" width="260" height="44" rx="8" fill="#fef2f2" stroke="#f87171" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="578" y="183" text-anchor="middle" font-size="12" font-weight="700" fill="#991b1b">同一个强耦合代码仓库</text>
+  <text x="578" y="199" text-anchor="middle" font-size="10.5" fill="#7f1d1d">共享文件 · 共享类型接口 · 共享测试</text>
+
+  <text x="578" y="232" text-anchor="middle" font-size="11.5" fill="#475569">状态高度耦合 · 等成本下单 Agent 常反超</text>
+
+  <rect x="420" y="252" width="316" height="48" rx="8" fill="#fee2e2"/>
+  <text x="578" y="274" text-anchor="middle" font-size="16" font-weight="800" fill="#991b1b">仅 +1–5 pp 增益，成本最高 3.8×</text>
+  <text x="578" y="291" text-anchor="middle" font-size="11" fill="#b91c1c">NL2Repo &amp; ProgramBench（随机任务）</text>
+</svg>

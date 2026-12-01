@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 370" font-family="-apple-system, BlinkMacSystemFont, 'Lato', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="780" height="370" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="15.5" font-weight="700" fill="#0f172a">The 3 Factors Behind Hard-Task Subagent Gains (Visualized)</text>
+
+  <!-- ROW 1: Self-checking -->
+  <rect x="24" y="54" width="732" height="90" rx="10" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.4"/>
+  <rect x="24" y="54" width="8" height="90" rx="4" fill="#16a34a"/>
+  <text x="48" y="82" font-size="13.5" font-weight="700" fill="#166534">1. Self-Checking</text>
+  <rect x="48" y="92" width="142" height="22" rx="11" fill="#dcfce7"/>
+  <text x="119" y="107" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">Solo + 1 sentence</text>
+
+  <!-- Mini diagram 1 -->
+  <rect x="220" y="68" width="90" height="24" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="265" y="84" text-anchor="middle" font-size="11" fill="#475569">Solo draft</text>
+  <text x="318" y="84" font-size="13" fill="#94a3b8">→</text>
+  <rect x="334" y="68" width="110" height="24" rx="5" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="389" y="84" text-anchor="middle" font-size="11" fill="#991b1b">Stops early ✗</text>
+
+  <rect x="220" y="104" width="90" height="24" rx="5" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="265" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+1-line probe</text>
+  <text x="318" y="120" font-size="13" fill="#16a34a">→</text>
+  <rect x="334" y="104" width="188" height="24" rx="5" fill="#dcfce7" stroke="#86efac"/>
+  <text x="428" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Recovers most gain ✓</text>
+
+  <text x="544" y="90" font-size="11.5" fill="#334155">Shrinks automatically from</text>
+  <text x="544" y="108" font-size="11.5" font-weight="700" fill="#166534">GPT-5.6 Sol → GPT-6.1 Sol</text>
+  <text x="544" y="125" font-size="11" fill="#64748b">as solo models check more.</text>
+
+  <!-- ROW 2: Fresh Context -->
+  <rect x="24" y="158" width="732" height="90" rx="10" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.4"/>
+  <rect x="24" y="158" width="8" height="90" rx="4" fill="#2563eb"/>
+  <text x="48" y="186" font-size="13.5" font-weight="700" fill="#1e40af">2. Fresh Context</text>
+  <rect x="48" y="196" width="142" height="22" rx="11" fill="#dbeafe"/>
+  <text x="119" y="211" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e40af">Solo + session reset</text>
+
+  <!-- Mini diagram 2: bloated bar vs clean split -->
+  <rect x="220" y="172" width="224" height="24" rx="5" fill="#e2e8f0" stroke="#94a3b8"/>
+  <rect x="350" y="172" width="94" height="24" rx="5" fill="#fecaca"/>
+  <text x="285" y="188" text-anchor="middle" font-size="10.5" fill="#475569">Bloated history...</text>
+  <text x="397" y="188" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991b1b">Stalled ✗</text>
+
+  <rect x="220" y="208" width="92" height="24" rx="5" fill="#dbeafe" stroke="#93c5fd"/>
+  <text x="266" y="224" text-anchor="middle" font-size="10.5" fill="#1e40af">Session 1</text>
+  <text x="319" y="224" font-size="13" font-weight="700" fill="#2563eb">↻</text>
+  <rect x="336" y="208" width="186" height="24" rx="5" fill="#2563eb"/>
+  <text x="429" y="224" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Empty New Session ✓</text>
+
+  <text x="544" y="194" font-size="11.5" fill="#334155">Beats resuming old thread</text>
+  <text x="544" y="212" font-size="11.5" font-weight="700" fill="#1e40af">in every comparison</text>
+  <text x="544" y="229" font-size="11" fill="#64748b">without paying for a swarm.</text>
+
+  <!-- ROW 3: Modularity -->
+  <rect x="24" y="262" width="732" height="90" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1.4"/>
+  <rect x="24" y="262" width="8" height="90" rx="4" fill="#d97706"/>
+  <text x="48" y="290" font-size="13.5" font-weight="700" fill="#92400e">3. Modularity</text>
+  <rect x="48" y="300" width="142" height="22" rx="11" fill="#fef3c7"/>
+  <text x="119" y="315" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">Genuinely structural</text>
+
+  <!-- Mini diagram 3: monolith vs modular files -->
+  <rect x="220" y="278" width="108" height="58" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="274" y="303" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">Solo: 1 big file</text>
+  <text x="274" y="320" text-anchor="middle" font-size="10" fill="#64748b">Longer functions</text>
+
+  <text x="340" y="311" font-size="14" font-weight="700" fill="#d97706">vs.</text>
+
+  <rect x="372" y="278" width="46" height="58" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text x="395" y="311" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">a.py</text>
+  <rect x="424" y="278" width="46" height="58" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text x="447" y="311" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">b.py</text>
+  <rect x="476" y="278" width="46" height="58" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text x="499" y="311" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">c.py</text>
+
+  <text x="544" y="298" font-size="11.5" fill="#334155">More files, shorter functions</text>
+  <text x="544" y="316" font-size="11.5" font-weight="700" fill="#92400e">Closer to upstream repos</text>
+  <text x="544" y="333" font-size="11" fill="#64748b">The real multi-agent edge.</text>
+</svg>

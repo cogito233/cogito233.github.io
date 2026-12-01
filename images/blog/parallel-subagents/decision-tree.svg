@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 265" font-family="-apple-system, BlinkMacSystemFont, 'Lato', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="780" height="265" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="15.5" font-weight="700" fill="#0f172a">Before Spawning Subagents: Fix Cheap Solo Bottlenecks First</text>
+
+  <!-- Row 1 -->
+  <rect x="28" y="54" width="330" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="81" font-size="12.5" font-weight="700" fill="#0f172a">1. Is the agent stopping verification too early?</text>
+  <text x="372" y="81" font-size="14" font-weight="700" fill="#16a34a">YES →</text>
+  <rect x="424" y="54" width="328" height="44" rx="8" fill="#dcfce7" stroke="#86efac"/>
+  <text x="440" y="81" font-size="12.5" font-weight="700" fill="#166534">Stay Solo · Add a 1-line probe/verify prompt</text>
+
+  <!-- Row 2 -->
+  <rect x="28" y="110" width="330" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="137" font-size="12.5" font-weight="700" fill="#0f172a">2. Is a long session looping with no progress?</text>
+  <text x="372" y="137" font-size="14" font-weight="700" fill="#2563eb">YES →</text>
+  <rect x="424" y="110" width="328" height="44" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
+  <text x="440" y="137" font-size="12.5" font-weight="700" fill="#1e40af">Stay Solo · Start a fresh empty session</text>
+
+  <!-- Row 3 -->
+  <rect x="28" y="166" width="330" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="193" font-size="12.5" font-weight="700" fill="#0f172a">3. Does modular splitting genuinely help?</text>
+  <text x="372" y="193" font-size="14" font-weight="700" fill="#d97706">YES →</text>
+  <rect x="424" y="166" width="328" height="44" rx="8" fill="#fef3c7" stroke="#fcd34d"/>
+  <text x="440" y="193" font-size="12.5" font-weight="700" fill="#92400e">Spawn Parallel Subagents (worth the cost)</text>
+
+  <!-- Bottom default bar -->
+  <rect x="28" y="222" width="724" height="28" rx="6" fill="#0f172a"/>
+  <text x="390" y="240" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Otherwise: Stay Solo — avoid paying up to 3.8× for a 1–5 pp average gain.</text>
+</svg>

@@ -54,6 +54,21 @@ $acad-venue: #8c1d18;
       color: $acad-ink;
     }
 
+    a strong {
+      color: inherit;
+    }
+
+    p a,
+    li a {
+      text-decoration: underline;
+      text-decoration-color: rgba($acad-link, 0.32);
+      text-underline-offset: 2px;
+
+      &:hover {
+        text-decoration-color: $acad-link-hover;
+      }
+    }
+
     h2 {
       clear: both;
       margin: 3rem 0 1.1rem;
@@ -179,6 +194,33 @@ $acad-venue: #8c1d18;
     .hl__award {
       color: $acad-venue;
       font-weight: 700;
+    }
+
+    li.hl__item--new {
+      margin-left: -0.75rem;
+      margin-right: -0.75rem;
+      padding: 0.45rem 0.75rem;
+      border-left: 3px solid $acad-link;
+      border-radius: 6px;
+      background: #f4f8fd;
+    }
+
+    .hl__badge {
+      display: inline-block;
+      margin-right: 0.35rem;
+      padding: 0.05rem 0.42rem;
+      border-radius: 4px;
+      background: $acad-link;
+      color: #ffffff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      vertical-align: 1px;
+    }
+
+    .hl__badge--preview {
+      background: $acad-venue;
     }
   }
 
