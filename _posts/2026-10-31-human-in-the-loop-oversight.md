@@ -1,5 +1,8 @@
 ---
+layout: research-post
 title: "Toward Human-in-the-Loop Oversight for Long-Horizon Agent Projects"
+title_zh: "面向长周期 Agent 项目的人在回路监督"
+default_lang: en
 date: 2026-10-31
 permalink: /blog/human-in-the-loop-oversight/
 excerpt: "The cost of overseeing many agents depends on how many breaks in continuity a human has to reconcile, not on how many agents run. Treat agents as procedures and tasks as objects: keep each task's history in the repo, keep the human's view to one screen, and let agents attach, act and exit."
@@ -7,9 +10,6 @@ tags:
   - agents
   - human-in-the-loop
   - research workflow
-classes:
-  - wide
-  - bilingual
 ---
 
 {% include base_path %}

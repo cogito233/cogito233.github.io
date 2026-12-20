@@ -1,5 +1,8 @@
 ---
+layout: research-post
 title: "Why Anthropic's +90% Multi-Agent Win Doesn't Transfer Directly to Coding"
+title_zh: "为什么 Anthropic 的 +90% 多 Agent 红利没有直接复制到写代码上？"
+default_lang: en
 date: 2026-11-30
 permalink: /blog/when-are-parallel-subagents-effective/
 excerpt: "Anthropic's multi-agent research system beat a single agent by 90.2%. On real repository construction, default parallel subagents add only 1–5 pp at up to 3.8× cost—and when they do help on hard tasks, we decompose the gain into three factors (two of which don't need parallelism at all)."
@@ -7,9 +10,6 @@ tags:
   - coding-agents
   - subagents
   - scaling
-classes:
-  - wide
-  - bilingual
 ---
 
 {% include base_path %}

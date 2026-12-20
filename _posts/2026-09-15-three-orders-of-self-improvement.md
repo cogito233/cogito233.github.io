@@ -1,5 +1,8 @@
 ---
+layout: research-post
 title: "How Far Has RSI Gotten in Post-Training?"
+title_zh: "RSI 在后训练上，做到了什么程度？"
+default_lang: en
 date: 2026-09-17
 permalink: /blog/three-orders-of-self-improvement/
 excerpt: "Self-refine, self-play, self-evolve, RSI: in post-training one variable separates them, how much of the objective is handed to the agent. Order 0 is a plain code agent. Agents complete order 1 today; order 2 is done by pipelines humans design and agents execute; order 3 has never been done by a machine."
@@ -7,9 +10,6 @@ tags:
   - evaluation
   - agents
   - self-improvement
-classes:
-  - wide
-  - bilingual
 ---
 
 {% include base_path %}

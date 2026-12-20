@@ -1,0 +1,122 @@
+---
+layout: default
+---
+
+{% include base_path %}
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="{{ base_path }}/assets/css/research-post.css">
+
+<article class="rp" data-default-lang="{{ page.default_lang | default: 'en' }}" itemscope itemtype="http://schema.org/CreativeWork">
+  <header class="rp-band">
+    <div class="rp-band-inner">
+      <div class="rp-topbar">
+        <a class="rp-back" href="{{ base_path }}/blog/">
+          <span class="lang lang-zh" {% if page.default_lang != 'zh' %}style="display:none;"{% endif %}>← 返回博客列表 · {{ site.title }}</span>
+          <span class="lang lang-en" {% if page.default_lang == 'zh' %}style="display:none;"{% endif %}>← All posts · {{ site.title }}</span>
+        </a>
+        {% if page.bilingual != false %}
+        <div class="lang-switch" role="tablist" aria-label="Language">
+          <button type="button" class="lang-btn" role="tab" data-lang="zh" aria-selected="false">中文</button>
+          <button type="button" class="lang-btn" role="tab" data-lang="en" aria-selected="false">English</button>
+        </div>
+        {% endif %}
+      </div>
+
+      <h1 class="rp-title" itemprop="headline">
+        {% if page.title_zh %}
+          <span class="lang lang-zh" {% if page.default_lang != 'zh' %}style="display:none;"{% endif %}>{{ page.title_zh }}</span>
+          <span class="lang lang-en" {% if page.default_lang == 'zh' %}style="display:none;"{% endif %}>{{ page.title }}</span>
+        {% else %}
+          {{ page.title }}
+        {% endif %}
+      </h1>
+      {% if page.subtitle_zh or page.excerpt %}
+      <p class="rp-subtitle">
+        {% if page.subtitle_zh %}
+          <span class="lang lang-zh" {% if page.default_lang != 'zh' %}style="display:none;"{% endif %}>{{ page.subtitle_zh }}</span>
+          <span class="lang lang-en" {% if page.default_lang == 'zh' %}style="display:none;"{% endif %}>{{ page.excerpt }}</span>
+        {% else %}
+          {{ page.excerpt }}
+        {% endif %}
+      </p>
+      {% endif %}
+    </div>
+  </header>
+
+  <dl class="rp-meta">
+    <div>
+      <dt><span class="lang lang-zh">作者</span><span class="lang lang-en">Author</span></dt>
+      <dd>{{ page.author | default: site.author.name }}</dd>
+    </div>
+    {% if page.affiliation %}
+    <div>
+      <dt><span class="lang lang-zh">单位</span><span class="lang lang-en">Affiliation</span></dt>
+      <dd>{{ page.affiliation }}</dd>
+    </div>
+    {% endif %}
+    <div>
+      <dt><span class="lang lang-zh">发布时间</span><span class="lang lang-en">Published</span></dt>
+      <dd><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time></dd>
+    </div>
+    {% if page.links %}
+    <div>
+      <dt><span class="lang lang-zh">相关链接</span><span class="lang lang-en">Links</span></dt>
+      <dd class="rp-meta-links">
+        {% for item in page.links %}
+          <a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.label }}</a>{% unless forloop.last %} · {% endunless %}
+        {% endfor %}
+      </dd>
+    </div>
+    {% endif %}
+  </dl>
+
+  <div class="rp-body">
+    <div class="rp-prose" itemprop="text">
+      {{ content }}
+    </div>
+  </div>
+
+  <footer class="rp-footer">
+    <div class="rp-footer-inner">
+      <a href="{{ base_path }}/">{{ site.title }}</a>
+      <span>·</span>
+      <a href="{{ base_path }}/blog/"><span class="lang lang-zh">全部文章</span><span class="lang lang-en">All posts</span></a>
+      <span>·</span>
+      <span>© {{ site.time | date: '%Y' }}</span>
+    </div>
+  </footer>
+</article>
+
+<script>
+(function () {
+  var KEY = 'blog_lang';
+  var root = document.querySelector('article.rp');
+  if (!root) return;
+  var defaultLang = root.getAttribute('data-default-lang') || 'en';
+
+  function setLang(lang) {
+    document.querySelectorAll('.lang').forEach(function (el) {
+      var match = el.classList.contains('lang-' + lang);
+      el.hidden = !match;
+      el.style.display = match ? '' : 'none';
+    });
+    document.querySelectorAll('.rp-topbar .lang-btn').forEach(function (b) {
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+  }
+
+  var h = (location.hash || '').replace('#', '');
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  var init = (h === 'en' || h === 'zh') ? h : ((saved === 'en' || saved === 'zh') ? saved : defaultLang);
+  setLang(init);
+
+  document.querySelectorAll('.rp-topbar .lang-btn').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+  });
+})();
+</script>
